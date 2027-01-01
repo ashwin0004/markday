@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Silky fade + gentle slide-up + subtle scale-in transition for flagship-smooth navigation.
 Route<T> smoothPageRoute<T>(Widget page) {

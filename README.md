@@ -85,7 +85,7 @@ web/                     # Flutter web entry point and app icons
 
 ### Prerequisites
 
-- Flutter SDK (Dart 3.3 or later)
+- Flutter 3.50.4 (the version used by CI; Dart 3.14 or later)
 - Android Studio or another editor configured for Flutter
 - A device or emulator
 
