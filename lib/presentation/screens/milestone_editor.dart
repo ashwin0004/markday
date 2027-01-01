@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:uuid/uuid.dart';
 
@@ -40,8 +40,7 @@ class MilestoneEditorScreen extends ConsumerWidget {
       body: ReorderableListView.builder(
         padding: const EdgeInsets.fromLTRB(12, 8, 12, 96),
         itemCount: milestones.length,
-        onReorder: (oldIndex, newIndex) {
-          if (newIndex > oldIndex) newIndex--;
+        onReorderItem: (oldIndex, newIndex) {
           final item = milestones.removeAt(oldIndex);
           milestones.insert(newIndex, item);
           final reindexed = <Milestone>[];

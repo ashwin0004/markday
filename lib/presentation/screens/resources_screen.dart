@@ -1,6 +1,6 @@
 import 'dart:io';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../services/wallpaper_service.dart';
 
@@ -19,7 +19,7 @@ class ResourcesScreen extends StatelessWidget {
         children: [
           const _ResourceCard(
             icon: Icons.wallpaper_rounded,
-            color: const Color(0xFFFFB74D),
+            color: Color(0xFFFFB74D),
             title: 'Perfect Lock-Screen Fit',
             body: 'Use the OnePlus 11R / 20.1:9 (1240 × 2772 px) preset in Studio → Create Photo, '
                 'and keep the Top Clock Safe Zone slider around 24%–28% so your clock never overlaps the glass card.',
@@ -35,7 +35,7 @@ class ResourcesScreen extends StatelessWidget {
           ),
           const _ResourceCard(
             icon: Icons.ios_share_rounded,
-            color: const Color(0xFF6DF0FF),
+            color: Color(0xFF6DF0FF),
             title: 'iPhone / iOS Wallpaper Tip',
             body: '1. Tap Create Photo → Save PNG.\n'
                 '2. Open the Photos app and select the MarkDay image.\n'
@@ -43,13 +43,13 @@ class ResourcesScreen extends StatelessWidget {
           ),
           const _ResourceCard(
             icon: Icons.event_available_rounded,
-            color: const Color(0xFFFF7597),
+            color: Color(0xFFFF7597),
             title: 'Calendar Sync (.ics)',
             body: 'Tap Create Photo → Sync .ics Calendar to export your target date and every milestone with reminder alarms straight into Google or Apple Calendar.',
           ),
           const _ResourceCard(
             icon: Icons.auto_awesome_rounded,
-            color: const Color(0xFFF2CC8F),
+            color: Color(0xFFF2CC8F),
             title: 'Export Sharpness & Sharing',
             body: 'MarkDay always exports lossless full-resolution PNGs for crisp text and frosted glass. '
                 'Use Share Story Card (9:16) to post clean countdown updates to WhatsApp or Instagram.',
